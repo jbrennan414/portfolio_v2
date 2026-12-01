@@ -2,6 +2,7 @@ import skiBunksImg from '../assets/img/ski-bunks.jpg'
 import skiScraperImg from '../assets/img/skiscraper.jpg'
 import findMyFourteenerImg from '../assets/img/findmyfourteener.png'
 import currenseeImg from '../assets/img/currensee.svg'
+import desktopDugoutImg from '../assets/img/desktop-dugout.jpg'
 
 const projects = [
   {
@@ -14,6 +15,15 @@ const projects = [
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/fb/6f/f2fb6fab-37b7-8014-dbd5-dc80c19cd24f/Placeholder.mill/400x400Icon.ApSiOS01-75.jpg',
     tagline: 'Quit Nicotine',
     meta: 'iOS · 2025',
+  },
+  {
+    id: 'desktopdugout',
+    title: 'Desktop Dugout',
+    description:
+      'A 3D-printed desktop baseball scoreboard. An ESP32 pulls live MLB scores over Wi-Fi from an AWS Lambda + DynamoDB backend and updates the line score inning by inning.',
+    link: 'https://desktopdugout.com',
+    kind: 'image',
+    image: desktopDugoutImg,
   },
   {
     id: 'skibunks',
